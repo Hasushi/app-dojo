@@ -1,0 +1,12 @@
+{
+  "total_logs": 18,
+  "status_count": {
+    "2xx": 8,
+    "3xx": 2,
+    "4xx": 4,
+    "5xx": 4
+  },
+  "error_rate": 0.2222222222222222,
+  "avg_latency_ms": 77.38888888888889,
+  "most_frequent_path": "/api/users"
+}
